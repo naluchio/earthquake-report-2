@@ -1,0 +1,14 @@
+---
+title: "report.qmd"
+---
+
+```{r}
+load(here::here("data", "clean", "clean.RData"))
+
+library(tidyverse)
+clean |> 
+  filter(mag>5.0) |> 
+  ggplot() +
+  aes(x = time, y = mag, color = mag) +
+  geom_point()
+```

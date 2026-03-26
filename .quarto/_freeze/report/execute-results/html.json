@@ -1,0 +1,17 @@
+{
+  "hash": "7ee3326574d5d82073b1b05f87db3466",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"report.qmd\"\n---\n\n\n::: {.cell}\n\n```{.r .cell-code}\nload(here::here(\"data\", \"clean\", \"clean.RData\"))\n\nlibrary(tidyverse)\n```\n\n::: {.cell-output .cell-output-stderr}\n\n```\n── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──\n✔ dplyr     1.1.4     ✔ readr     2.1.6\n✔ forcats   1.0.1     ✔ stringr   1.6.0\n✔ ggplot2   4.0.1     ✔ tibble    3.3.1\n✔ lubridate 1.9.4     ✔ tidyr     1.3.2\n✔ purrr     1.2.1     \n── Conflicts ────────────────────────────────────────── tidyverse_conflicts() ──\n✖ dplyr::filter() masks stats::filter()\n✖ dplyr::lag()    masks stats::lag()\nℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors\n```\n\n\n:::\n\n```{.r .cell-code}\nclean |> \n  filter(mag>5.0) |> \n  ggplot() +\n  aes(x = time, y = mag, color = mag) +\n  geom_point()\n```\n\n::: {.cell-output-display}\n![](report_files/figure-html/unnamed-chunk-1-1.png){width=672}\n:::\n:::\n\n",
+    "supporting": [
+      "report_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
